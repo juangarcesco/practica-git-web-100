@@ -1,1 +1,1 @@
-modo=produccion
+modo=mantenimiento
