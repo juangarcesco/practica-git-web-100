@@ -5,6 +5,109 @@ Este repositorio documenta una práctica completa de **100 ejercicios secuencial
 El escenario consiste en llevar una **Bitácora de Mantenimiento de una Flota / Proyecto** para comprender en la práctica el historial real, las ramas (`branches`), los Pull Requests (`PR`), la resolución de conflictos, los `Issues` y los `Releases`.
 
 ---
+| # | Qué haces (en corto) | Qué significa realmente en palabras sencillas |
+|---:|---|---|
+| 1 | Crear repo practica-git-web-100 | Creas la carpeta principal del proyecto en la nube de GitHub. |
+| 2 | Crear 00_indice.txt | Guardas tu primer archivo y creas el primer "punto de guardado" (commit). |
+| 3 | Crear 01_resumen.txt | Agregas un segundo archivo de texto al proyecto. |
+| 4 | Editar 01_resumen.txt | Modificas un archivo existente y guardas una nueva foto de cómo quedó. |
+| 5 | Crear docs/reglas.txt | Al escribir docs/ creas una carpeta y un archivo adentro al mismo tiempo. |
+| 6 | Crear docs/glosario.txt | Guardas otro archivo dentro de la misma carpeta docs. |
+| 7 | Crear docs/pendientes.txt | Creas una lista de tareas dentro de la carpeta docs. |
+| 8 | Crear logs/2026/enero.txt | Creas una carpeta dentro de otra carpeta (logs > 2026) con un archivo. |
+| 9 | Editar enero.txt (Día 2) | Añades información nueva al mismo archivo y guardas el cambio. |
+| 10 | Editar enero.txt (Día 3) | Vuelves a añadir texto para ir acumulando historial de cambios. |
+| 11 | Crear logs/2026/febrero.txt | Creas un segundo archivo de registro en la misma subcarpeta. |
+| 12 | Actualizar 00_indice.txt | Mantienes al día tu archivo índice para reflejar las nuevas carpetas. |
+| 13 | Crear config/ajustes.txt | Creas una carpeta de configuración con un parámetro de ejemplo. |
+| 14 | Renombrar a entorno.txt | Cambias el nombre de un archivo sin perder su contenido ni su historial. |
+| 15 | Crear notas_rapidas.txt | Agregas un borrador temporal en la raíz para practicar cómo borrarlo luego. |
+| 16 | Ver History de enero.txt | Abres la línea de tiempo para ver cuántas veces se editó ese archivo. |
+| 17 | Ver el ID del commit | Miras exactamente qué letras/líneas se agregaron (en verde) en un guardado. |
+| 18 | Usar Blame | Ves quién escribió cada línea específica del archivo y en qué fecha. |
+| 19 | Usar Raw | Abres el texto puro sin la interfaz de GitHub (útil para copiar o enlazar). |
+| 20 | Borrar notas_rapidas.txt | Eliminas el borrador; el borrado también queda guardado como un commit. |
+| 21 | Marcar tarea 1 [HECHO] | Actualizas el estado de una tarea dentro de un archivo de texto. |
+| 22 | Agregar regla 2 en reglas.txt | Amplías la documentación del proyecto. |
+| 23 | Abrir lista de Commits | Ves el historial completo de todo el repositorio, no solo de un archivo. |
+| 24 | Usar Browse files antiguo | Viajas en el tiempo para ver cómo eran las carpetas en el pasado. |
+| 25 | Volver a la rama main | Regresas al presente (la versión actual y oficial del proyecto). |
+| 26 | Crear rama feature/marzo | Sacas una copia de trabajo paralela para no dañar la versión oficial. |
+| 27 | Crear marzo.txt en la copia | Agregas un archivo que solo existe en tu borrador feature/marzo. |
+| 28 | Editar marzo.txt (Día 2) | Sigues trabajando y guardando avances dentro de tu borrador. |
+| 29 | Editar marzo.txt (Día 3) | Terminas tus avances en la copia paralela. |
+| 30 | Cambiar a main y comprobar | Confirmas que main sigue intacta y limpia, sin marzo.txt. |
+| 31 | Crear rama docs/actualizacion-glosario | Sacas otra copia paralela independiente para editar el glosario. |
+| 32 | Editar glosario (1ra línea) | Agregas un término nuevo en esa copia paralela. |
+| 33 | Editar glosario (2da línea) | Agregas otro término (acumulas 2 guardados en esta rama). |
+| 34 | Verificar glosario en main | Compruebas que en la versión oficial el glosario no ha cambiado aún. |
+| 35 | Crear rama hotfix/entorno | Sacas una copia rápida para una corrección de emergencia (hotfix). |
+| 36 | Cambiar produccion a mantenimiento | Aplicas la corrección dentro de la rama hotfix/entorno. |
+| 37 | Editar 01_resumen.txt en main | Haces un cambio directo en la versión oficial mientras existen otras ramas. |
+| 38 | Abrir pestaña Branches | Ves el panel de control con todas las copias paralelas abiertas. |
+| 39 | Revisar ahead / behind | Ves cuántos guardados le faltan o le sobran a cada copia respecto a main. |
+| 40 | Crear rama experimento/descartable | Haces una prueba desechable para aprender a cancelar trabajo luego. |
+| 41 | Ir a Pull requests > New | Inicias la solicitud formal para revisar y juntar dos ramas. |
+| 42 | base: main ← compare: feature/marzo | Le dices a GitHub: "quiero meter lo de feature/marzo dentro de main". |
+| 43 | Crear el PR de marzo | Abres la ficha de revisión con un título y una explicación clara. |
+| 44 | Comentar línea en Files changed | Dejas una nota de revisión en una línea exacta (como hacen los equipos). |
+| 45 | Merge pull request | Apruebas y unes los cambios de feature/marzo dentro de main con todo su historial. |
+| 46 | Delete branch (feature/marzo) | Borras la copia temporal porque su contenido ya está a salvo en main. |
+| 47 | Crear PR de actualizacion-glosario | Pides permiso para meter los cambios del glosario en main. |
+| 48 | Revisar pestaña Commits del PR | Compruebas que esa rama trae exactamente los 2 guardados que hiciste. |
+| 49 | Squash and merge | Aplastas esos 2 guardados en 1 solo commit limpio al entrar a main. |
+| 50 | Borrar rama del glosario | Limpias la rama que ya cumplió su función. |
+| 51 | Crear PR de hotfix/entorno | Abres la solicitud para meter la corrección urgente en main. |
+| 52 | Rebase and merge | Metes el cambio poniéndolo al final de la fila en línea recta (sin nudos en el gráfico). |
+| 53 | Borrar rama hotfix/entorno | Limpias la rama de la corrección urgente. |
+| 54 | Cerrar PR de experimento/descartable | Rechazas y cierras una propuesta sin mezclarla con main. |
+| 55 | Borrar rama manualmente | Eliminas desde la lista de Branches la prueba que descartaste. |
+| 56 | Agregar Prioridad: Seguridad en main | Preparas una línea base para provocar un choque controlado. |
+| 57 | Crear rama conflicto-a | Sacas una copia desde ese punto exacto. |
+| 58 | Cambiar línea a Velocidad en copia | Editas la misma línea en la rama paralela. |
+| 59 | Cambiar línea a Estabilidad en main | Editas exactamente la misma línea en main (ahora ambas chocan). |
+| 60 | Crear PR de conflicto-a → main | Intentas juntar dos versiones que se contradicen en la misma línea. |
+| 61 | Ver aviso de conflicto | Aprendes a reconocer la alerta amarilla cuando Git no puede decidir solo. |
+| 62 | Clic en Resolve conflicts | Abres el editor web para resolver el choque a mano. |
+| 63 | Borrar marcas <<< === >>> | Eliges el texto final que debe quedar y eliminas los símbolos de error. |
+| 64 | Mark as resolved > Commit | Le confirmas a GitHub que ya arreglaste el conflicto. |
+| 65 | Fusionar PR y borrar conflicto-a | Completas la unión y limpias la rama. |
+| 66 | Crear rama conflicto-borrado | Preparas otro tipo de choque: borrar vs. editar. |
+| 67 | Borrar entorno.txt en la copia | Eliminas el archivo en la rama secundaria. |
+| 68 | Editar entorno.txt en main | Mientras tanto, el mismo archivo sigue vivo y editado en main. |
+| 69 | Abrir PR y ver el conflicto | Observas cómo GitHub te avisa que una rama borró lo que la otra editó. |
+| 70 | Cerrar PR y borrar rama | Descartas el intento fallido para mantener el proyecto sano. |
+| 71 | Crear Issue Crear reporte de abril | Creas un ticket/tarea pendiente (por ejemplo, el #1). |
+| 72 | Crear Issue con etiqueta documentation | Aprendes a categorizar tareas usando etiquetas de colores (Labels). |
+| 73 | Crear etiqueta roja urgente | Personalizas tus propias categorías de prioridad. |
+| 74 | Crear Issue con urgente y bug | Le pones varias etiquetas a un mismo problema. |
+| 75 | Crear Milestone Cierre Q1 2026 | Creas una meta o fecha límite que agrupa varias tareas. |
+| 76 | Asignar los 3 Issues al Milestone | Metes tus tickets dentro de esa meta para medir el porcentaje de avance. |
+| 77 | Crear logs/2026/abril.txt en main | Haces el trabajo que pedía el Issue de abril. |
+| 78 | Escribir Closes #1 en el commit | Le ordenas a GitHub que cierre automáticamente la tarea #1 al guardar. |
+| 79 | Verificar Issue cerrado solo | Compruebas que la automatización funcionó sin cerrarlo a mano. |
+| 80 | Crear rama fix/indice | Vuelves a usar una copia paralela para la siguiente tarea. |
+| 81 | Agregar abril.txt en 00_indice.txt | Actualizas el índice en esa rama. |
+| 82 | Abrir PR con Fixes #2 | Vinculas el cierre automático de la tarea al momento de aprobar el PR. |
+| 83 | Fusionar PR y comprobar #2 | Verificas que al fusionar con main, el Issue #2 se cerró solo. |
+| 84 | Comentar mencionando enero.txt | Documentas la revisión dentro del propio ticket. |
+| 85 | Cerrar Issue y ver Milestone al 100% | Completas la última tarea y ves la barra de progreso llena. |
+| 86 | Abrir Releases > New release | Empiezas a publicar una versión oficial y congelada del proyecto. |
+| 87 | Crear tag v1.0.0 | Le pones un número de versión estándar a ese punto de la historia. |
+| 88 | Escribir título y descripción | Documentas qué trae de nuevo esta versión. |
+| 89 | Publish release | Dejas la versión v1.0.0 publicada y disponible para descarga. |
+| 90 | Marcar tarea 2 [HECHO] en main | Haces una mejora pequeña después de la versión 1.0.0. |
+| 91 | Crear Release v1.0.1 | Usas un número de parche (+0.0.1) para cambios pequeños. |
+| 92 | Usar Generate release notes | Dejas que GitHub redacte automáticamente la lista de cambios incluidos. |
+| 93 | Descargar el .zip de v1.0.0 | Compruebas que puedes bajar cómo estaba el proyecto en una versión antigua. |
+| 94 | Buscar palabra con / | Usas el buscador global del repositorio para hallar texto dentro de archivos. |
+| 95 | Presionar t y escribir feb | Usas el atajo de teclado para saltar a cualquier archivo al instante. |
+| 96 | Ver Insights > Network | Miras el mapa visual de todas las ramas, fusiones y commits que hiciste. |
+| 97 | Ver Insights > Pulse | Revisas el resumen estadístico de actividad (PRs unidos, Issues cerrados). |
+| 98 | Activar Automatically delete head branches | Configuras GitHub para que borre solo las ramas ya fusionadas y no te toque hacerlo a mano. |
+| 99 | Anotar fecha final en 01_resumen.txt | Cierras tu bitácora dejando constancia del fin del laboratorio. |
+| 100 | Publicar versión final v2.0.0 | Congelas tu proyecto terminado con una versión mayor oficial. |
+---
 
 ## Tabla de Contenidos
 
