@@ -1,1 +1,2 @@
 Commit: punto de guardado
+Branch: linea paralela de desarrollo
