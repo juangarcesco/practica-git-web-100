@@ -1,3 +1,5 @@
+QUEDE EN EL 75
+
 # Laboratorio Práctico de GitHub Web (100 Ejercicios con `.txt`)
 
 Este repositorio documenta una práctica completa de **100 ejercicios secuenciales** diseñados exclusivamente para la **interfaz gráfica web de GitHub**, utilizando únicamente archivos de texto plano (`.txt`).
