@@ -1,3 +1,4 @@
 Estado actual: Fase 1 iniciada
 Notas: Ramas paralelas activas
-Prioridad del mes: Estabilidad
+Prioridad del mes: Velocidad y Estabilidad
+
